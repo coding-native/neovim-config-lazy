@@ -8,7 +8,7 @@ return {
       },
       tools = {
         hermes = {
-          cmd = { "hermes", "--tui", "--profile=software-engineer" },
+          cmd = { "hermes", "--tui" },
         }
       }
     },
